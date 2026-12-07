@@ -1,3 +1,5 @@
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1a3b4b35-fae5-4686-aa7a-2937774a2f0a" />
+
 # Kubernetes 이론 — 1장 1교시
 ## Kubernetes 등장 배경과 핵심 개념
 
